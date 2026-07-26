@@ -46,6 +46,12 @@ clock/
 - Add multiple time zone support
 - Add 12/24 hour format toggle
 
-## About Visionary Kraft Studio
 
-This project is part of the Visionary Kraft Studio JavaScript Collection.
+## 📄 License
+
+This project is open source and available for personal and educational use.
+
+---
+
+<p align="center">Made with 💜 by VKS (Visionary Kraft Studio) </p>
+
